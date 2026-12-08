@@ -5,7 +5,6 @@ This file records the prompts, representative AI responses, and observations for
 ## Activity 1 — Basic Prompt Writing (Electricity)
 
 ### Prompt A: Vague
-> Tell me about electricity.
 
 **Representative AI response**
 
